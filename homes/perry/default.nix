@@ -18,7 +18,7 @@
     btop
     nvtopPackages.full
     mpv
-    #vivaldi
+    vivaldi
     obs-studio
     qbittorrent
     protonvpn-gui
