@@ -5,7 +5,8 @@
     ./steam.nix
     ./nh.nix
     ./tv.nix
+    ./opencode.nix
     ./easyeffects.nix
-   ];
+  ];
 
 }

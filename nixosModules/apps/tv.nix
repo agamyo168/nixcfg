@@ -62,7 +62,7 @@
       #dataDir = "/media/jellyfin";
       group = "multimedia";
     };
-    systemd.service.jellyfin = {
+    systemd.services.jellyfin = {
       serviceConfig = {
         MemoryMax = "1G";
 

@@ -17,8 +17,8 @@
   # };
   powerManagement.cpuFreqGovernor = "performance";
   nixosModules = {
-    desktop.gnome.enable = false;
-    desktop.kde.enable = true;
+    #   desktop.gnome.enable = false;
+    #    desktop.kde.enable = true;
     desktop.niri.enable = true;
     #    services.calibre-web.enable = true;
     services.cloudflare-warp.enable = true;

@@ -101,7 +101,7 @@
       pkgs.treefmt
       pkgs.golines
       pkgs.ripgrep
-      nodePackages.prettier
+      #nodePackages.prettier
     ];
   };
 }

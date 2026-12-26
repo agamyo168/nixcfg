@@ -9,7 +9,6 @@
     #pm2
     nodejs_24
     #STREAMING:
-    android-studio
     youtube-music
     jellyfin-rpc
     #stremio
@@ -50,7 +49,9 @@
     nixvim.enable = true;
     firefox.enable = true;
     vivaldi.enable = true;
-    caprine.enable = true;
+    #caprine.enable = true;
+    jetbrains-idea.enable = true;
+
   };
   # Home Manager needs a bit of information about you and the paths it should
   # manage.

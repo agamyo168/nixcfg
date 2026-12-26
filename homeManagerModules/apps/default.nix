@@ -5,6 +5,7 @@
     ./git.nix
     ./vscodium.nix
     ./discord.nix
+    ./intelji.nix
     ./caprine.nix
     #    ./yt-dlp.nix
     ./exercism.nix

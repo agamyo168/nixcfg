@@ -2,7 +2,8 @@
 {
   environment.systemPackages = with pkgs; [
     #Apps
-    docker_28
+    #docker_28
+    docker
     docker-compose
 
   ];
